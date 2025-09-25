@@ -1,0 +1,2 @@
+# Openharmony-
+基于Openharmony开源代码添加人脸识别自动报警的智慧安防系统
