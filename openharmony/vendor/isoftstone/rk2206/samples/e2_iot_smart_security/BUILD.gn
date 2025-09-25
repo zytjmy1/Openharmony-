@@ -1,0 +1,57 @@
+# Copyright (c)  2024 iSoftStone Education Co., Ltd.
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+import("//build/lite/config/component/lite_component.gni")
+
+smart_security_sources = [
+    "iot_smart_security_example.c",
+    "src/smart_security.c",
+    "src/mq2.c",
+    "src/su_03t.c",
+    "src/iot.c",
+    "src/lcd.c",
+]
+
+smart_security_include_dirs = [
+    "include",
+    "//utils/native/lite/include",
+    "//kernel/liteos_m/components/cmsis/2.0",
+    "//base/iot_hardware/peripheral/interfaces/kits",
+    "//vendor/isoftstone/rk2206/samples/c2_lcd/include",
+    "//third_party/paho_mqtt/MQTTClient-C/src",
+    "//third_party/paho_mqtt/MQTTPacket/src",
+    "//third_party/musl/porting/liteos_m/kernel/include",
+    "//third_party/cJSON",
+    "//device/rockchip/hardware/project/rk2206/src",
+    "//device/rockchip/hardware/lib/hal/inc/",
+    "//device/rockchip/rk2206/adapter/include",
+    "//device/rockchip/rk2206/sdk_liteos/board/include",
+    "//third_party/lwip/src/include/lwip",
+]
+
+static_library("iot_smart_security_example") {
+    sources = smart_security_sources
+    include_dirs = smart_security_include_dirs
+    
+    public_deps = [
+        "//device/rockchip/rk2206/adapter/hals/communication/wifi_lite/wifiservice:wifiservice"
+    ]
+    
+    deps = [
+        "//device/rockchip/hardware:hardware",
+        "//kernel/liteos_m/kal/posix",
+        "//base/iot_hardware/peripheral:iothardware",
+        "//third_party/paho_mqtt:pahomqtt_static",
+        "//build/lite/config/component/cJSON:cjson_static"
+    ]
+}

@@ -1,0 +1,54 @@
+# Copyright (c)  2024 iSoftStone Education Co., Ltd.
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+
+static_library("smart_security_example") {
+    sources = [
+        "src/lcd.c",
+        "src/smart_security.c",
+        "src/system_config.c",
+        "src/mq2.c",
+        "src/su_03t.c",
+        "src/mpu6050.c",
+        "src/iot.c",  # WiFi/MQTT实现文件
+        "src/picture.c",  # WiFi图标数据文件
+        "src/udp_server.c",  # UDP服务器实现文件
+        "src/image_alarm.c"  # 图像报警处理文件（用于TCP客户端接收的图像识别结果）
+        "src/tcp_client.c",  # TCP客户端实现文件
+    ]
+
+    include_dirs = [
+        "//utils/native/lite/include",
+        "include",
+        "//base/iot_hardware/peripheral/interfaces/kits",
+        "//device/rockchip/rk2206/adapter/include",
+        "//device/rockchip/rk2206/sdk_liteos/board/include",
+        "//device/rockchip/hardware/lib/hal/inc",
+        "//device/rockchip/hardware/lib/CMSIS/Device/RK2206/Include/",
+        "//third_party/cJSON",
+        "//third_party/musl/porting/liteos_m/kernel/include",
+        "//third_party/paho_mqtt/MQTTPacket/src",
+        "//third_party/paho_mqtt/MQTTClient-C/src",
+        "//third_party/lwip/src/include/lwip",
+        "//kernel/liteos_m/kernel/include",
+    ]
+
+    public_deps = [
+        "//device/rockchip/rk2206/adapter/hals/communication/wifi_lite/wifiservice:wifiservice"
+    ]
+
+    deps = [
+        "//device/rockchip/hardware:hardware",
+        "//kernel/liteos_m/kal/posix"
+    ]
+}

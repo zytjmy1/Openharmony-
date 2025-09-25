@@ -1,0 +1,271 @@
+10:23:41 	Upgrade Tool v1.61
+
+10:23:41 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+10:23:41 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+10:23:41 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 LD
+10:23:53 	Upgrade Tool v1.61
+
+10:23:53 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+10:23:53 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+10:23:53 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 db /home/openharmony/out/rk2206/isoftstone-rk2206/images/rk2206_db_loader.bin
+10:23:53 	Current Device Location ID:111
+10:23:53 	Error:InitializeUsb-->open device failed,err=-4
+10:23:53 	Command mode out
+10:25:03 	Upgrade Tool v1.61
+
+10:25:03 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+10:25:03 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+10:25:03 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 db /home/openharmony/out/rk2206/isoftstone-rk2206/images/rk2206_db_loader.bin
+10:25:03 	Current Device Location ID:111
+10:25:03 	Error:InitializeUsb-->open device failed,err=-4
+10:25:03 	Command mode out
+10:38:13 	Upgrade Tool v1.61
+
+10:38:13 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+10:38:13 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+10:38:13 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 sudo db /home/openharmony/out/rk2206/isoftstone-rk2206/images/rk2206_db_loader.bin
+10:38:13 	Current Device Location ID:111
+10:38:13 	Command mode out
+10:42:20 	Upgrade Tool v1.61
+
+10:42:20 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+10:42:20 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+10:42:20 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 db /home/openharmony/out/rk2206/isoftstone-rk2206/images/rk2206_db_loader.bin
+10:42:20 	Current Device Location ID:111
+10:42:20 	Error:InitializeUsb-->open device failed,err=-4
+10:42:20 	Command mode out
+10:45:50 	Upgrade Tool v1.61
+
+10:45:50 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+10:45:50 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+10:45:50 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 LD
+10:45:57 	Upgrade Tool v1.61
+
+10:45:57 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+10:45:57 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+10:45:57 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 db /home/openharmony/out/rk2206/isoftstone-rk2206/images/rk2206_db_loader.bin
+10:45:57 	Current Device Location ID:111
+10:45:57 	Error:InitializeUsb-->open device failed,err=-4
+10:45:57 	Command mode out
+11:06:45 	Upgrade Tool v1.61
+
+11:06:45 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+11:06:45 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+11:06:45 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 db /home/openharmony/out/rk2206/isoftstone-rk2206/images/rk2206_db_loader.bin
+11:06:45 	Current Device Location ID:111
+11:06:45 	Error:InitializeUsb-->open device failed,err=-4
+11:06:45 	Command mode out
+11:07:24 	Upgrade Tool v1.61
+
+11:07:24 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+11:07:24 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+11:07:24 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 db /home/openharmony/out/rk2206/isoftstone-rk2206/images/rk2206_db_loader.bin
+11:07:24 	Current Device Location ID:111
+11:07:24 	Error:InitializeUsb-->open device failed,err=-4
+11:07:24 	Command mode out
+11:28:47 	Upgrade Tool v1.61
+
+11:28:47 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+11:28:47 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+11:28:47 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 db /home/openharmony/out/rk2206/isoftstone-rk2206/images/rk2206_db_loader.bin
+11:28:47 	Current Device Location ID:111
+11:28:47 	Error:InitializeUsb-->open device failed,err=-4
+11:28:47 	Command mode out
+11:43:35 	Upgrade Tool v1.61
+
+11:43:35 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+11:43:35 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+11:43:35 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 db /home/openharmony/out/rk2206/isoftstone-rk2206/images/rk2206_db_loader.bin
+11:43:36 	Current Device Location ID:111
+11:43:36 	Error:InitializeUsb-->open device failed,err=-4
+11:43:36 	Command mode out
+11:43:59 	Upgrade Tool v1.61
+
+11:43:59 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+11:43:59 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+11:43:59 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 db /home/openharmony/out/rk2206/isoftstone-rk2206/images/rk2206_db_loader.bin
+11:43:59 	Current Device Location ID:111
+11:43:59 	Error:InitializeUsb-->open device failed,err=-4
+11:43:59 	Command mode out
+11:51:59 	Upgrade Tool v1.61
+
+11:51:59 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+11:51:59 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+11:51:59 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 db /home/openharmony/out/rk2206/isoftstone-rk2206/images/rk2206_db_loader.bin
+11:51:59 	Current Device Location ID:111
+11:51:59 	Error:InitializeUsb-->open device failed,err=-4
+11:51:59 	Command mode out
+11:53:26 	Upgrade Tool v1.61
+
+11:53:26 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+11:53:26 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+11:53:26 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 wl 0 /home/openharmony/out/rk2206/isoftstone-rk2206/images/Firmware.img
+11:53:26 	Current Device Location ID:111
+11:53:27 	Error:InitializeUsb-->open device failed,err=-4
+11:53:27 	Command mode out
+11:54:46 	Upgrade Tool v1.61
+
+11:54:46 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+11:54:46 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+11:54:46 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 wl 0 /home/openharmony/out/rk2206/isoftstone-rk2206/images/Firmware.img
+11:54:46 	Current Device Location ID:111
+11:54:46 	Error:InitializeUsb-->open device failed,err=-4
+11:54:46 	Command mode out
+11:55:31 	Upgrade Tool v1.61
+
+11:55:31 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+11:55:31 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+11:55:31 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 wl 0 /home/openharmony/out/rk2206/isoftstone-rk2206/images/Firmware.img
+11:55:31 	Current Device Location ID:111
+11:55:32 	Error:InitializeUsb-->open device failed,err=-4
+11:55:32 	Command mode out
+11:55:47 	Upgrade Tool v1.61
+
+11:55:47 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+11:55:47 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+11:55:47 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 db /home/openharmony/out/rk2206/isoftstone-rk2206/images/rk2206_db_loader.bin
+11:55:47 	Current Device Location ID:111
+11:55:47 	Error:InitializeUsb-->open device failed,err=-4
+11:55:47 	Command mode out
+12:00:36 	Upgrade Tool v1.61
+
+12:00:36 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+12:00:36 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+12:00:36 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 db /home/openharmony/out/rk2206/isoftstone-rk2206/images/rk2206_db_loader.bin
+12:00:37 	Current Device Location ID:111
+12:00:37 	Error:InitializeUsb-->open device failed,err=-4
+12:00:37 	Command mode out
+14:25:55 	Upgrade Tool v1.61
+
+14:25:55 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+14:25:55 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+14:25:55 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 db /home/openharmony/out/rk2206/isoftstone-rk2206/images/rk2206_db_loader.bin
+14:26:37 	Upgrade Tool v1.61
+
+14:26:37 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+14:26:37 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+14:26:37 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 LD
+14:26:41 	Upgrade Tool v1.61
+
+14:26:41 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+14:26:41 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+14:26:41 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 db /home/openharmony/out/rk2206/isoftstone-rk2206/images/rk2206_db_loader.bin
+14:26:41 	Current Device Location ID:111
+14:26:41 	Error:InitializeUsb-->open device failed,err=-4
+14:26:41 	Command mode out
+14:28:29 	Upgrade Tool v1.61
+
+14:28:29 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+14:28:29 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+14:28:29 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 LD
+14:28:33 	Upgrade Tool v1.61
+
+14:28:33 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+14:28:33 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+14:28:33 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 db /home/openharmony/out/rk2206/isoftstone-rk2206/images/rk2206_db_loader.bin
+14:28:33 	Current Device Location ID:111
+14:28:33 	Error:InitializeUsb-->open device failed,err=-4
+14:28:33 	Command mode out
+14:36:21 	Upgrade Tool v1.61
+
+14:36:21 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+14:36:21 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+14:36:21 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 db /home/openharmony/out/rk2206/isoftstone-rk2206/images/rk2206_db_loader.bin
+14:36:21 	Current Device Location ID:111
+14:36:21 	Error:InitializeUsb-->open device failed,err=-4
+14:36:21 	Command mode out
+14:41:24 	Upgrade Tool v1.61
+
+14:41:24 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+14:41:24 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+14:41:24 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 db /home/openharmony/out/rk2206/isoftstone-rk2206/images/rk2206_db_loader.bin
+14:41:24 	Current Device Location ID:111
+14:41:24 	Error:InitializeUsb-->open device failed,err=-4
+14:41:24 	Command mode out
+14:41:36 	Upgrade Tool v1.61
+
+14:41:36 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+14:41:36 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+14:41:36 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 LD
+14:42:22 	Upgrade Tool v1.61
+
+14:42:22 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+14:42:22 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+14:42:22 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 LD
+14:42:24 	Upgrade Tool v1.61
+
+14:42:24 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+14:42:24 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+14:42:24 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 db /home/openharmony/out/rk2206/isoftstone-rk2206/images/rk2206_db_loader.bin
+14:42:24 	Current Device Location ID:111
+14:42:24 	Error:InitializeUsb-->open device failed,err=-4
+14:42:24 	Command mode out
+14:49:25 	Upgrade Tool v1.61
+
+14:49:25 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+14:49:25 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+14:49:25 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 db /home/openharmony/out/rk2206/isoftstone-rk2206/images/rk2206_db_loader.bin
+14:49:25 	Current Device Location ID:111
+14:49:25 	Error:InitializeUsb-->open device failed,err=-4
+14:49:25 	Command mode out
+14:49:48 	Upgrade Tool v1.61
+
+14:49:48 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+14:49:48 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+14:49:48 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 db /home/openharmony/out/rk2206/isoftstone-rk2206/images/rk2206_db_loader.bin
+14:49:48 	Current Device Location ID:111
+14:49:48 	Error:InitializeUsb-->open device failed,err=-4
+14:49:48 	Command mode out
+14:54:31 	Upgrade Tool v1.61
+
+14:54:31 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+14:54:31 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+14:54:31 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 db /home/openharmony/out/rk2206/isoftstone-rk2206/images/rk2206_db_loader.bin
+14:54:31 	Current Device Location ID:111
+14:54:31 	Error:InitializeUsb-->open device failed,err=-4
+14:54:31 	Command mode out
+18:49:39 	Upgrade Tool v1.61
+
+18:49:39 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+18:49:39 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+18:49:39 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 db /home/openharmony/out/rk2206/isoftstone-rk2206/images/rk2206_db_loader.bin
+18:49:39 	Current Device Location ID:111
+18:49:39 	Error:InitializeUsb-->open device failed,err=-4
+18:49:39 	Command mode out
+18:49:44 	Upgrade Tool v1.61
+
+18:49:44 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+18:49:44 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+18:49:44 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 db /home/openharmony/out/rk2206/isoftstone-rk2206/images/rk2206_db_loader.bin
+18:49:44 	Current Device Location ID:111
+18:49:44 	Error:InitializeUsb-->open device failed,err=-4
+18:49:44 	Command mode out
+18:59:06 	Upgrade Tool v1.61
+
+18:59:06 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+18:59:06 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+18:59:06 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 db /home/openharmony/out/rk2206/isoftstone-rk2206/images/rk2206_db_loader.bin
+18:59:06 	Current Device Location ID:111
+18:59:06 	Error:InitializeUsb-->open device failed,err=-4
+18:59:06 	Command mode out
+18:59:15 	Upgrade Tool v1.61
+
+18:59:15 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+18:59:15 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+18:59:15 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 LD
+19:05:31 	Upgrade Tool v1.61
+
+19:05:31 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+19:05:31 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+19:05:31 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 db /home/openharmony/out/rk2206/isoftstone-rk2206/images/rk2206_db_loader.bin
+19:05:31 	Current Device Location ID:111
+19:05:31 	Error:InitializeUsb-->open device failed,err=-4
+19:05:31 	Command mode out
+19:38:13 	Upgrade Tool v1.61
+
+19:38:13 	Current process in /home/openharmony/device/rockchip/tools/linux/bin
+19:38:13 	Using /home/openharmony/device/rockchip/tools/linux/bin/config.ini
+19:38:13 	Command Line: /home/openharmony/device/rockchip/tools/linux/bin/flash.x86_64 db /home/openharmony/out/rk2206/isoftstone-rk2206/images/rk2206_db_loader.bin
+19:38:13 	Current Device Location ID:111
+19:38:13 	Error:InitializeUsb-->open device failed,err=-4
+19:38:13 	Command mode out

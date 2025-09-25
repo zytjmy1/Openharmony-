@@ -1,0 +1,26 @@
+{
+    "board": {
+        "ip": "192.168.10.21",
+        "port": 8888
+    },
+    "camera": {
+        "index": 0,
+        "width": 640,
+        "height": 480,
+        "fps": 30
+    },
+    "detection": {
+        "confidence_threshold": 0.5,
+        "alert_cooldown": 5,
+        "model_path": "/home/openharmony/yolov8n.pt"
+    },
+    "authorized_persons": [
+        "张三",
+        "李四",
+        "王五"
+    ],
+    "alert_settings": {
+        "duration": 3,
+        "auto_stop": true
+    }
+}

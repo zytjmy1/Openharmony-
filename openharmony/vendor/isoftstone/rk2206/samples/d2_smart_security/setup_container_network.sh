@@ -1,0 +1,62 @@
+#!/bin/bash
+
+echo "🌐 容器网络配置脚本 - 192.168.2.x 网段"
+echo "========================================"
+
+echo ""
+echo "📋 当前状态:"
+echo "  容器IP: 172.17.0.2 (Docker默认网段)"
+echo "  开发板IP: 192.168.2.1"
+echo "  目标: 将容器调整到 192.168.2.x 网段"
+
+echo ""
+echo "🚀 执行步骤 (需要在宿主机运行):"
+echo ""
+
+echo "1️⃣ 退出当前容器:"
+echo "   exit"
+echo ""
+
+echo "2️⃣ 创建自定义网络:"
+echo "   # 创建192.168.2.x网段的Docker网络"
+echo "   docker network create --driver bridge \\"
+echo "     --subnet=192.168.2.0/24 \\"
+echo "     --ip-range=192.168.2.100/28 \\"
+echo "     --gateway=192.168.2.1 \\"
+echo "     dev-board-network"
+echo ""
+
+echo "3️⃣ 使用自定义网络启动容器:"
+echo "   docker run -it \\"
+echo "     --network dev-board-network \\"
+echo "     --ip 192.168.2.100 \\"
+echo "     -v /home/xxx/code:/home \\"
+echo "     -w /home/openharmony \\"
+echo "     ae33c06f45c5df47454bef920ef0f781aa058e6e47bea191ecfe87a5461d1c37"
+echo ""
+
+echo "4️⃣ 验证网络配置:"
+echo "   # 在新容器中运行"
+echo "   hostname -I"
+echo "   python3 -c \"import socket; s=socket.socket(); print('✅ 连接成功' if s.connect_ex(('192.168.2.1', 8888))==0 else '❌ 连接失败'); s.close()\""
+echo ""
+
+echo "⚠️  注意事项:"
+echo "   - 这种方法会创建一个新容器"
+echo "   - 容器IP将是 192.168.2.100"
+echo "   - 网关设置为 192.168.2.1 (开发板IP)"
+echo ""
+
+echo "🔧 替代方案 - 使用主机网络模式:"
+echo "   如果上述方法不行，可以使用:"
+echo "   docker run --network host -it \\"
+echo "     -v /home/xxx/code:/home \\"
+echo "     -w /home/openharmony \\"
+echo "     ae33c06f45c5df47454bef920ef0f781aa058e6e47bea191ecfe87a5461d1c37"
+echo ""
+
+echo "📝 执行顺序:"
+echo "1. 输入 'exit' 退出当前容器"
+echo "2. 在宿主机执行上述 docker network create 命令"
+echo "3. 在宿主机执行上述 docker run 命令"
+echo "4. 在新容器中测试连接"
